@@ -1,0 +1,11 @@
+{
+  "name": "devops-vps-deployment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
